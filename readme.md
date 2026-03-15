@@ -1,4 +1,4 @@
-# Latihan Dasar Git
+# Latihan Git
 
 Repositori ini digunakan untuk mempelajari dan melatih penggunaan Git.
 
@@ -24,4 +24,3 @@ Proyek ini berisi catatan dan latihan dasar dalam menggunakan Git, seperti branc
 - `git checkout`
 - `git merge`
 
-OK nice
